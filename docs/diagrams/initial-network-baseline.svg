@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="739.8pt" height="457.92pt" viewBox="0 0 739.8 457.92" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T09:51:26.554255</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 457.92 
+L 739.8 457.92 
+L 739.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 23.8842 376.20864 
+L 324.1998 376.20864 
+Q 335.0808 376.20864 335.0808 369.55584 
+L 335.0808 75.05856 
+Q 335.0808 68.40576 324.1998 68.40576 
+L 23.8842 68.40576 
+Q 13.0032 68.40576 13.0032 75.05856 
+L 13.0032 369.55584 
+Q 13.0032 376.20864 23.8842 376.20864 
+z
+" clip-path="url(#p3fc1e62332)" style="fill: #f7faff; stroke: #185b9d; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 42.0192 243.15264 
+L 306.0648 243.15264 
+Q 316.9458 243.15264 316.9458 236.49984 
+L 316.9458 146.02176 
+Q 316.9458 139.36896 306.0648 139.36896 
+L 42.0192 139.36896 
+Q 31.1382 139.36896 31.1382 146.02176 
+L 31.1382 236.49984 
+Q 31.1382 243.15264 42.0192 243.15264 
+z
+" clip-path="url(#p3fc1e62332)" style="fill: #f0f6fc; stroke: #185b9d; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 42.0192 351.81504 
+L 306.0648 351.81504 
+Q 316.9458 351.81504 316.9458 345.16224 
+L 316.9458 254.68416 
+Q 316.9458 248.03136 306.0648 248.03136 
+L 42.0192 248.03136 
+Q 31.1382 248.03136 31.1382 254.68416 
+L 31.1382 345.16224 
+Q 31.1382 351.81504 42.0192 351.81504 
+z
+" clip-path="url(#p3fc1e62332)" style="fill: #eef8f5; stroke: #16736f; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 408.3462 376.20864 
+L 708.6618 376.20864 
+Q 719.5428 376.20864 719.5428 369.55584 
+L 719.5428 75.05856 
+Q 719.5428 68.40576 708.6618 68.40576 
+L 408.3462 68.40576 
+Q 397.4652 68.40576 397.4652 75.05856 
+L 397.4652 369.55584 
+Q 397.4652 376.20864 408.3462 376.20864 
+z
+" clip-path="url(#p3fc1e62332)" style="fill: #f7faff; stroke: #185b9d; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 426.4812 243.15264 
+L 690.5268 243.15264 
+Q 701.4078 243.15264 701.4078 236.49984 
+L 701.4078 146.02176 
+Q 701.4078 139.36896 690.5268 139.36896 
+L 426.4812 139.36896 
+Q 415.6002 139.36896 415.6002 146.02176 
+L 415.6002 236.49984 
+Q 415.6002 243.15264 426.4812 243.15264 
+z
+" clip-path="url(#p3fc1e62332)" style="fill: #f0f6fc; stroke: #185b9d; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 426.4812 351.81504 
+L 690.5268 351.81504 
+Q 701.4078 351.81504 701.4078 345.16224 
+L 701.4078 254.68416 
+Q 701.4078 248.03136 690.5268 248.03136 
+L 426.4812 248.03136 
+Q 415.6002 248.03136 415.6002 254.68416 
+L 415.6002 345.16224 
+Q 415.6002 351.81504 426.4812 351.81504 
+z
+" clip-path="url(#p3fc1e62332)" style="fill: #eef8f5; stroke: #16736f; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 334.12517 113.6448 
+Q 364.459872 113.6448 394.794575 113.6448 
+" clip-path="url(#p3fc1e62332)" style="fill: none; stroke: #16736f; stroke-width: 1.9; stroke-linecap: round"/>
+    <path d="M 340.12517 116.6448 
+L 334.12517 113.6448 
+L 340.12517 110.6448 
+" clip-path="url(#p3fc1e62332)" style="fill: none; stroke: #16736f; stroke-width: 1.9; stroke-linecap: round"/>
+    <path d="M 388.794575 110.6448 
+L 394.794575 113.6448 
+L 388.794575 116.6448 
+" clip-path="url(#p3fc1e62332)" style="fill: none; stroke: #16736f; stroke-width: 1.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c42" x="18.081" y="34.244719" transform="rotate(-0 18.081 34.244719)">Initial branch network baseline</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526577" x="18.081" y="52.559569" transform="rotate(-0 18.081 52.559569)">Historical completed topology before Storage, Backup and P2S extensions</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #185b9d" x="34.7652" y="101.4087" transform="rotate(-0 34.7652 101.4087)">Sydney - Australia East</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c42" x="34.7652" y="126.500212" transform="rotate(-0 34.7652 126.500212)">10.10.0.0/16</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #185b9d" x="52.9002" y="171.612056" transform="rotate(-0 52.9002 171.612056)">Tech subnet</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #172c42" transform="translate(52.9002 196.760444)">10.10.10.0/24  |  subnet NSG</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #172c42" transform="translate(52.9002 214.727866)">10.10.10.101  |  private Ubuntu VM</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #16736f" x="52.9002" y="280.274456" transform="rotate(-0 52.9002 280.274456)">Management subnet</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #172c42" transform="translate(52.9002 305.422844)">10.10.20.0/24  |  subnet NSG</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #172c42" transform="translate(52.9002 323.390266)">10.10.20.101  |  private Ubuntu VM</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #185b9d" x="419.2272" y="101.4087" transform="rotate(-0 419.2272 101.4087)">Victoria - Australia Southeast</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172c42" x="419.2272" y="126.500212" transform="rotate(-0 419.2272 126.500212)">10.20.0.0/16</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #185b9d" x="437.3622" y="171.612056" transform="rotate(-0 437.3622 171.612056)">Tech subnet</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #172c42" transform="translate(437.3622 196.760444)">10.20.10.0/24  |  subnet NSG</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #172c42" transform="translate(437.3622 214.727866)">10.20.10.101  |  private Ubuntu VM</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #16736f" x="437.3622" y="280.274456" transform="rotate(-0 437.3622 280.274456)">Management subnet</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #172c42" transform="translate(437.3622 305.422844)">10.20.20.0/24  |  subnet NSG</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #172c42" transform="translate(437.3622 323.390266)">10.20.20.101  |  private Ubuntu VM</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172c42" x="174.042" y="390.8448" transform="rotate(-0 174.042 390.8448)">Bastion Developer in Sydney</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172c42" x="558.504" y="390.8448" transform="rotate(-0 558.504 390.8448)">Bastion Developer in Victoria</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172c42" x="369.9" y="421.8912" transform="rotate(-0 369.9 421.8912)">Global VNet peering. No VM public IPs. NSGs and guest iptables enforce HTTPS policy.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3fc1e62332">
+   <rect x="7.2" y="7.2" width="725.4" height="443.52"/>
+  </clipPath>
+ </defs>
+</svg>
