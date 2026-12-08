@@ -1,5 +1,7 @@
 # ☁️ Sydney and Victoria Azure Infrastructure Lab
 
+![Sydney and Victoria Azure Infrastructure Lab](./Azure_Infrastructure_Preview.png)
+
 ![ Microsoft Azure ](https://img.shields.io/badge/Microsoft%20Azure-0078D4) ![ Linux ](https://img.shields.io/badge/Linux-363636) ![ Networking ](https://img.shields.io/badge/Networking-006B75) ![ Cloud Infrastructure ](https://img.shields.io/badge/Cloud%20Infrastructure-5C2D91)
 
 ## Project Overview
