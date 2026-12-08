@@ -1,4 +1,42 @@
-# Sydney and Victoria Azure Lab
+# ☁️ Sydney and Victoria Azure Infrastructure Lab
+
+![ Microsoft Azure ](https://img.shields.io/badge/Microsoft%20Azure-0078D4) ![ Linux ](https://img.shields.io/badge/Linux-363636) ![ Networking ](https://img.shields.io/badge/Networking-006B75) ![ Cloud Infrastructure ](https://img.shields.io/badge/Cloud%20Infrastructure-5C2D91)
+
+## Project Overview
+
+I built a four-VM Azure lab to model a Sydney and Victoria branch network, with separate Tech and Management subnets at each site.
+
+## Project Objectives
+
+- Connect both sites and verify which traffic the network security rules allow or deny.
+- Test what Tech and Management users can do with Azure role assignments.
+- Practise monitoring, backup, restore and resource cleanup.
+
+## Lab documentation
+
+- [Architecture Diagram](#initial-network-diagram)
+- [Technologies Used](#skills-i-practised)
+- [Implementation Workflow](#numbered-lab-workflows)
+- [Configuration Screenshots](#backup-and-private-storage-evidence)
+- [Cost Management and Resource Cleanup](#cleanup)
+
+## Testing and Validation
+
+My connectivity tests confirmed that Management could reach Tech at each site and that Sydney Tech could reach Victoria Tech after peering. The rules blocked Sydney Tech from reaching the Management VMs.
+
+## Troubleshooting
+
+I used the expected allow and deny results to compare traffic direction and identify where outbound network security rules applied.
+
+## Lessons Learned
+
+VNet peering provided connectivity between sites. Network security rules and Azure RBAC controlled two different things: traffic between workloads and what users could do with Azure resources.
+
+## Related Azure projects
+
+- [Azure Container Apps Deployment and Rollback Lab](https://github.com/johnty980/azure-container-apps-lab)
+- [Family Trip Budget on Azure](https://github.com/johnty980/azure-family-trip-budget)
+
 
 *Project overview and completed results*
 
